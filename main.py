@@ -1,19 +1,17 @@
-snack_name="crisps"
-price=120.5
-quntity=10
-is_available=True
-print("the snack name is",snack_name)
-print("the price is",price)
-print("the quntity",quntity)
-print("is the snack available",is_available)
-
-print(type(snack_name))
-print(type(price))
-print(type(quntity))
-print(type(is_available))
-total=price*quntity
-print("the total is",total)
-print("is the price below 200 ",price<200)
-print ("is quntity grater than 5",quntity>5)
-shop_name="shilos "+"shop"
-print("the name of the shop is",shop_name)
+classmates=["Pendo","Winnie","Victor","Jayden"]
+print(classmates)
+print(len (classmates))
+print("first classmates",classmates[0])
+print("last classmates",classmates[3])
+classmates.append("Winnie")
+classmates.pop()
+classmates.sort()
+print(classmates)
+student={"name":"Tamara","age":13,"subject":"science"}
+print(student)
+student["age"]=21
+print(student)
+student["grade"]=9
+print(student)
+student.pop("name")
+print(student)
