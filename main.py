@@ -1,17 +1,21 @@
-classmates=["Pendo","Winnie","Victor","Jayden"]
-print(classmates)
-print(len (classmates))
-print("first classmates",classmates[0])
-print("last classmates",classmates[3])
-classmates.append("Winnie")
-classmates.pop()
-classmates.sort()
-print(classmates)
-student={"name":"Tamara","age":13,"subject":"science"}
-print(student)
-student["age"]=21
-print(student)
-student["grade"]=9
-print(student)
-student.pop("name")
-print(student)
+pasta=("pasta ","italian",20,"meidum")
+burrito=("burrito","mexican",45,"large")
+print(pasta)
+print(burrito)
+print("first element",pasta[0])
+print("last element",burrito[3])
+ingredients={"milk","flour","yeast","water","flour","milk"}
+ingredients.add("olive oil")
+print(ingredients)
+ingredients2={"vanilla essence","flour","eggs","milk","yeast"}
+
+print(ingredients2)
+all_ingredients=ingredients.union(ingredients2)
+
+shared=ingredients.intersection(ingredients2)
+notshared=ingredients.symmetric_difference(ingredients2)
+onlyingredients=ingredients.difference(ingredients2)
+print("all ingredients",all_ingredients)
+print("shared",shared)
+print("not shared",notshared)
+print("only ingredients",onlyingredients)
